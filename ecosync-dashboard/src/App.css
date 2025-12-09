@@ -1,0 +1,26 @@
+:root { --bg: #1a1a1a; --card: #2a2a2a; --text: #fff; --green: #00e676; --red: #ff5252; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: sans-serif; }
+
+.dashboard-container { padding: 2rem; max-width: 1200px; margin: 0 auto; }
+
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; border-bottom: 1px solid #333; padding-bottom: 1rem; }
+
+.status-bar { display: flex; gap: 1rem; }
+.badge { padding: 0.5rem 1rem; border-radius: 20px; font-weight: bold; font-size: 0.9rem; }
+.badge.green { background: rgba(0, 230, 118, 0.2); color: var(--green); }
+.badge.red { background: rgba(255, 82, 82, 0.2); color: var(--red); }
+.badge.gray { background: #333; color: #ccc; }
+
+.grid-layout { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 1.5rem; }
+
+.node-card { background: var(--card); border-radius: 12px; padding: 1.5rem; border: 1px solid #333; }
+.card-header { display: flex; justify-content: space-between; margin-bottom: 1rem; }
+
+.status-dot { width: 10px; height: 10px; border-radius: 50%; }
+.status-dot.safe { background: var(--green); box-shadow: 0 0 8px var(--green); }
+.status-dot.danger { background: var(--red); box-shadow: 0 0 8px var(--red); }
+
+.stats p { margin: 5px 0; font-size: 0.9rem; color: #aaa; display: flex; justify-content: space-between; }
+.stats strong { color: #fff; }
+
+.waiting-msg { grid-column: 1 / -1; text-align: center; padding: 3rem; color: #666; }
